@@ -1,0 +1,25 @@
+{
+  "gateways": [
+    {
+      "name": "gateway-a-openai",
+      "protocol": "openai",
+      "baseUrl": "https://api.provider-a.example/v1",
+      "apiKeyEnv": "GATEWAY_A_API_KEY",
+      "model": "deepseek-chat"
+    },
+    {
+      "name": "gateway-b-openai",
+      "protocol": "openai",
+      "baseUrl": "https://api.provider-b.example/v1",
+      "apiKeyEnv": "GATEWAY_B_API_KEY",
+      "model": "gpt-4.1-mini"
+    },
+    {
+      "name": "gateway-c-anthropic",
+      "protocol": "anthropic",
+      "baseUrl": "https://api.provider-c.example/v1",
+      "apiKeyEnv": "GATEWAY_C_API_KEY",
+      "model": "claude-sonnet-4-5"
+    }
+  ]
+}
