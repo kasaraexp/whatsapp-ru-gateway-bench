@@ -1,0 +1,34 @@
+{
+  "name": "whatsapp-ru-gateway-bench",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to compare RU/KZ WhatsApp bot transports (offline matrix) and benchmark OpenAI/Anthropic LLM gateways under short-turn bot concurrency (p50/p95 TTFT, 429/5xx, JSON validity).",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/bench.mjs",
+  "bin": {
+    "wa-ru-bench": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "node ./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "evolution-api",
+    "green-api",
+    "wazzup24",
+    "llm-benchmark",
+    "ttft",
+    "openai",
+    "anthropic",
+    "ru-kz"
+  ],
+  "homepage": "https://rullm.org/ranking/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kasaraexp/whatsapp-ru-gateway-bench.git"
+  }
+}
